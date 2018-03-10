@@ -1,0 +1,99 @@
+## Linked List
+
+#### What is linked list?
+
+Linkedlist is a sequential data structure (order matters) similar to an array.<br>
+A linked list is a dynamic data structure where it can shrink or grow in size dynamically, unlike an array where the memory allocation has to be done when it is created.
+
+A linkedlist consists of series of nodes, where each node contains some data and the address of the next node, the starting point is called `head`, whereas the end node points to `null`.
+
+#### Why use linked list?
+
+The benefit of using linked list is good memory management. 
+When we need an array to store 10 elements then a contiguous block of 10 bytes memory needs to be allocated. Whereas for linkedlist, we dont need single block of 10bytes memory. One byte could live somewhere, while the next byte could be stored in another place in memory altogether.
+
+#### When to use linked list?
+
+Use linkedlist if need to add/remove elements in beginning, since it takes O(1) constant time or if the size is changing frequently.
+Linkedlist can store data of different size and type, whereas array can store elements of same datatype.
+
+#### Disadvantages
+
+Wastes memory because of references.
+Random access of elements in linkedlist is not efficient as it takes O(n) time unlike arrays where randomly access an element is O(1) constant time.
+
+#### Types of Linked list
+
+- Singly linkedlist
+Each node knows only where its next neighbour lives, hence can be only traversed in one direction.
+- Doubly linkedlist
+Each node knows where its previous and next neighbor lives, hence can traverse in both direction.
+- Circular linkedlist
+A linkedlist where the end node points to the head node instead of null.
+
+#### Python implementation
+
+Operations
+add(element) 
+- at beginning : O(1)
+- at end : O(n)
+
+remove(element)
+- at beginning : O(1)
+- at end : O(n)
+
+traverse() - O(n)
+access() - O(n)
+
+```
+class Node:
+  def __init__(self, initdata):
+    self.data = initdata
+    self.next = None
+
+class LinkedList:
+  def __init__(self):
+    self.head = None
+
+  def add(self, data):
+    new_node = Node(data)
+
+    if self.head is None:
+      self.head = new_node
+    else:
+      current = self.head
+      while current.next is not None:
+        current = current.next
+
+      current.next = new_node
+
+  def remove(self, element):
+    current = self.head
+
+    if current.data == element:
+      self.head = current.next
+      current.next = None
+    else:
+      while current.next is not None:
+        if current.next.data == element:
+          current.next = current.next.next
+        else:
+          current = current.next
+
+  def traverse(self):
+    current = self.head
+
+    while current is not None:
+      print(current.data)
+      current = current.next
+
+def main():
+  l = LinkedList()
+  l.add(1)
+  l.add(2)
+  l.add(3)
+  l.traverse()
+
+if __name__ == '__main__':
+  main()
+```
