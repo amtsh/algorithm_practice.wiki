@@ -97,3 +97,17 @@ def main():
 if __name__ == '__main__':
   main()
 ```
+
+---
+
+## Binary Search Tree
+
+#### What is binary search tree?
+A binary search tree (BST) is a binary tree where it satisfies the restriction that the key in any node is larger than the keys in all nodes in that node's left subtree and smaller than the keys in all nodes in that node's right subtree.
+
+A binary tree is a data structure where each node has not more than 2 children.
+
+#### Why to use binary search tree?
+
+#### Python implementation
+
