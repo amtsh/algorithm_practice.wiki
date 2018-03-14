@@ -21,5 +21,19 @@ Scalability can refer to many different things
 - how much additional traffic can it handle or how many more transactions can be processed
 
 ### Manageability
+Designing a system that is easy to operate is another important consideration.
+
+Things to consider for manageability are 
+- the ease of diagnosing and understanding problems when they occur, 
+- ease of making updates or modifications, 
+- how simple the system is to operate. (i.e does it routinely operate without failure or exceptions?)
 
 ### Cost
+
+Cost is an important factor. It is the total cost of ownership. 
+It includes
+- hardware and software costs
+- deploy and maintain the system
+- amount of developer time the system takes to build
+- amount of operational effort required to run the system
+- amount of training required
