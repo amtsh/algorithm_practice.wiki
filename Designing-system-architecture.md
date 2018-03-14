@@ -1,4 +1,5 @@
 Designing large websites (mscrap)
+The basic principles that are considered when designing a distributed or large scale system and provide the basis for decisions, are described below.
 
 ### Availability
 The uptime of a website is critical to business, reputation, functionality of many companies. For ecommerce websites, being unavailable means loss of revenues. 
@@ -37,3 +38,8 @@ It includes
 - amount of developer time the system takes to build
 - amount of operational effort required to run the system
 - amount of training required
+
+---
+#### Tradeoff
+These principles face tradeoffs when designing a system. A basic example: choosing to address capacity by simply adding more servers (scalability) can come at the price of manageability (you have to operate an additional server) and cost (the price of the servers).
+---
