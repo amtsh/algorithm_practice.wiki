@@ -1,1 +1,25 @@
-.
+Designing large websites (mscrap)
+
+### Availability
+The uptime of a website is critical to business, reputation, functionality of many companies. For ecommerce websites, being unavailable means loss of revenues. 
+
+Hence careful consideration of availability is important
+- redundancy of key components (e.g extra application instance running as failover), 
+- rapid recovery in events of partial system failure
+- graceful degradation when problem occurs
+
+### Performance
+The speed of website affects usage, user satisfaction and even search engine rankings, hence affects revenue and retention. Hence its important to design a system optimised for fast responses and low latency.
+
+### Reliability
+
+A system needs to be reliable, such that a request for data will consistently return the same data. If the data is changed then the response should have new data. Users need confidence that the system will persist the records and can be relied for future retrieval.
+
+### Scalability
+Scalability can refer to many different things
+- effort required to increase capacity to handle greater amounts of load or how easy is it to add more storage capacity
+- how much additional traffic can it handle or how many more transactions can be processed
+
+### Manageability
+
+### Cost
