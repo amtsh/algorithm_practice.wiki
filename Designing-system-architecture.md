@@ -44,11 +44,11 @@ It includes
 These principles face tradeoffs when designing a system. A basic example: choosing to address capacity by simply adding more servers (scalability) can come at the price of manageability (you have to operate an additional server) and cost (the price of the servers).
 ---
 
-Faster data access
+#### Faster data access
 
 The whole point of system design is to provide users with faster data access even if the traffic varies in size.
 
-Proxies
+**Proxies**
 
 At a basic level, a proxy server is an intermediate piece of hardware/software that receives requests from clients and forwards them to the backend origin servers. 
 
@@ -56,7 +56,7 @@ Typically, proxies are used to filter requests, log requests, or sometimes trans
 
 e.g Varnish
 
-Load balancer
+**Load balancer**
 
 This component is used to distribute load across a set of nodes that are responsible for servicing requests.
 
@@ -70,7 +70,7 @@ Load balancers can be implemented as software or hardware appliances.
 
 Software load balancers - HAProxy, Nginx
 
-Cache
+**Cache**
 
 Cache works on the principle :  recently requested data is likely to be requested again.
 
@@ -78,13 +78,11 @@ A cache is like short-term memory: it has a limited amount of space,  faster tha
 
 e.g Memcached, Redis
 
-Queue
+**Queue**
 
 If a server has to spend much time on a request, it is common to receive too many requests than the server can handle. Each request has to wait for other request to get processed.
 
 A queue is used to solve this problem. When a client submits task requests to a queue they are no longer forced to wait for the results; instead they need only acknowledgement that the request was properly received. This acknowledgement can later serve as a reference for the results of the work when the client requires it.
 
 e.g RabbitMQ, Redis
-
-
 
