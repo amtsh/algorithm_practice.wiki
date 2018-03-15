@@ -44,7 +44,7 @@ It includes
 These principles face tradeoffs when designing a system. A basic example: choosing to address capacity by simply adding more servers (scalability) can come at the price of manageability (you have to operate an additional server) and cost (the price of the servers).
 ---
 
-#### Faster data access
+### Faster data access
 
 The whole point of system design is to provide users with faster data access even if the traffic varies in size.
 
