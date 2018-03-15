@@ -68,7 +68,8 @@ One of the challenges with load balancers is managing requests that depend on st
 
 Load balancers can be implemented as software or hardware appliances.
 
-Software load balancers - HAProxy, Nginx
+Software load balancers - HAProxy, Nginx, AWS Elastic loadbalancer (ELB)
+Hardware load balancer - Cisco
 
 **Cache**
 
