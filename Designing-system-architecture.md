@@ -87,3 +87,26 @@ A queue is used to solve this problem. When a client submits task requests to a 
 
 e.g RabbitMQ, Redis
 
+**Vertical scaling**
+
+Adding more hardware (CPU/RAM/Storage/GPU) to existing machine to increase its capacity.
+Limitation to how much CPU and RAM can be added.
+The responsibility of server increases, as its hardware failure can affect the availability.
+When taken offline for upgrade, service is affected.
+
+
+**Horizontal scaling**
+
+Adding a new machine to an existing cluster to increase capacity of entire cluster.
+No limitation of number of hosts that can be added, but have to deal with challenges of distributed system.
+Adding more servers means the need of an extra component to balance the load among them.
+
+
+**CAP theorem**
+
+The CAP theorem states that a distributed computer system cannot guarantee all of the following three properties at the same time: Consistency, Availability, Partition tolerance (tolerance to network failure between nodes)
+
+In a distributed system, if a network failure occurs between 2 nodes, then one has to choose between consistency (returning a correct response) and availability (responding to each request no matter if its correct or not).
+
+
+
