@@ -99,7 +99,7 @@ When taken offline for upgrade, service is affected.
 
 Adding a new machine to an existing cluster to increase capacity of entire cluster.
 No limitation of number of hosts that can be added, but have to deal with challenges of distributed system.
-Adding more servers means the need of an extra component to balance the load among them.
+Adding more servers means the need of an extra component to balance the load among them and need high degree of automation.
 
 
 **CAP theorem**
