@@ -111,3 +111,7 @@ A binary tree is a data structure where each node has not more than 2 children.
 
 #### Python implementation
 
+### Check if a binary tree is a binary search tree.
+
+Approach : Do inorder traversal of the tree, and store the values in array. If the array is sorted then it is a BST. Time complexity => O(n) as each node is visited only once. Space complexity => O(n) because of the array.
+
