@@ -125,14 +125,14 @@ The algorithm is slow for most cases but can be practical if the input is in mos
 #### Python implementation
 `
 def bubble_sort(A):
-    swapped = True
-    j = len(A)
-    while j > 0 and swapped:
-        swapped = False
-        for i in range(0, j-1):
-            if A[i] > A[i+1]:
-                A[i], A[i+1] = A[i+1], A[i]
-                swapped = True
-        j -= 1
-    return A
+  swapped = True
+  j = len(A)
+  while j > 0 and swapped:
+    swapped = False
+    for i in range(0, j-1):
+      if A[i] > A[i+1]:
+        A[i], A[i+1] = A[i+1], A[i]
+        swapped = True
+    j -= 1
+  return A
 `
