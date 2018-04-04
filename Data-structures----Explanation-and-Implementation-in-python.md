@@ -123,7 +123,7 @@ Bubble Sort is the simplest sorting algorithm that works by repeatedly swapping 
 The algorithm is slow for most cases but can be practical if the input is in mostly sorted order with some out-of-order elements.
 
 #### Python implementation
-`
+```
 def bubble_sort(A):
   swapped = True
   j = len(A)
@@ -135,4 +135,4 @@ def bubble_sort(A):
         swapped = True
     j -= 1
   return A
-`
+```
