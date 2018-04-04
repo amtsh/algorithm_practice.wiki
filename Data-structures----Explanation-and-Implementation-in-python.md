@@ -115,3 +115,24 @@ A binary tree is a data structure where each node has not more than 2 children.
 
 Approach : Do inorder traversal of the tree, and store the values in array. If the array is sorted then it is a BST. Time complexity => O(n) as each node is visited only once. Space complexity => O(n) because of the array.
 
+---
+
+## Bubble sorting
+
+Bubble Sort is the simplest sorting algorithm that works by repeatedly swapping the adjacent elements if they are in wrong order. The heavier elements sink to the bottom (end) of the list in each pass and the lighter elements bubble up to top (front) of list.
+The algorithm is slow for most cases but can be practical if the input is in mostly sorted order with some out-of-order elements.
+
+#### Python implementation
+`
+def bubble_sort(A):
+    swapped = True
+    j = len(A)
+    while j > 0 and swapped:
+        swapped = False
+        for i in range(0, j-1):
+            if A[i] > A[i+1]:
+                A[i], A[i+1] = A[i+1], A[i]
+                swapped = True
+        j -= 1
+    return A
+`
