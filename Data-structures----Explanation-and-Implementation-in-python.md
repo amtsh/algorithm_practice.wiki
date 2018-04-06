@@ -120,11 +120,19 @@ Approach : Do inorder traversal of the tree, and store the values in array. If t
 
 ## GRAPHS
 
+**Representation of Graphs**
+1. Edge list
+2. Adjacency list
+3. Adjacency matrix
+4. Node class with label, and neighbors
+
 **Traversing a graph**
-### Breadth first search (BFS): Breadth-first search (BFS) is a method for exploring a tree or graph. In a BFS, you first explore all the nodes one step away, then all the nodes two steps away, etc.
+### Breadth first search (BFS): 
+Breadth-first search (BFS) is a method for exploring a tree or graph. In a BFS, you first explore all the nodes one step away, then all the nodes two steps away, etc.
 Breadth-first search is like throwing a stone in the centre of a pond. The nodes you explore "ripple out" from the starting point.
 
-### Depth first search (BFS): Depth-first search (DFS) is a method for exploring a tree or graph. In a DFS, you go as deep as possible down one path before backing up and trying a different one.
+### Depth first search (BFS): 
+Depth-first search (DFS) is a method for exploring a tree or graph. In a DFS, you go as deep as possible down one path before backing up and trying a different one.
 
 
 
