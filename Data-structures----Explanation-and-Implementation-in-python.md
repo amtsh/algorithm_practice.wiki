@@ -1,3 +1,4 @@
+# DATA STRUCTURES
 ## Linked List
 
 #### What is linked list?
@@ -116,6 +117,18 @@ A binary tree is a data structure where each node has not more than 2 children.
 Approach : Do inorder traversal of the tree, and store the values in array. If the array is sorted then it is a BST. Time complexity => O(n) as each node is visited only once. Space complexity => O(n) because of the array.
 
 ---
+
+## GRAPHS
+
+**Traversing a graph**
+### Breadth first search (BFS): Breadth-first search (BFS) is a method for exploring a tree or graph. In a BFS, you first explore all the nodes one step away, then all the nodes two steps away, etc.
+Breadth-first search is like throwing a stone in the centre of a pond. The nodes you explore "ripple out" from the starting point.
+
+### Depth first search (BFS): Depth-first search (DFS) is a method for exploring a tree or graph. In a DFS, you go as deep as possible down one path before backing up and trying a different one.
+
+
+
+# ALGORITHMS
 
 ## Bubble sorting
 
